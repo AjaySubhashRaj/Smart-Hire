@@ -1,0 +1,15 @@
+streamlit
+pandera
+spacy
+scikit-learn
+numpy
+pandas
+xgboost
+shap
+joblib
+pdfplumber
+docx2txt
+pytest
+rank-bm25
+matplotlib
+seaborn

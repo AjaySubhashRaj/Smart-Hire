@@ -1,0 +1,1201 @@
+resume_id,category,raw_text,skills,experience_years,education_level
+RES_000,HR,"Name: Candidate_0
+Email: candidate_0@gmail.com
+Phone: +1-622-298-6724
+Address: 123 Main St, USA
+
+Experienced HR Professional with 3 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: screening, excel, communication.","screening, excel, communication",3.0,1
+RES_001,HR,"Name: Candidate_1
+Email: candidate_1@gmail.com
+Phone: +1-277-716-3504
+Address: 123 Main St, USA
+
+Experienced HR Professional with 10 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: screening, recruiting, communication.","screening, recruiting, communication",10.0,2
+RES_002,Data Science,"Name: Candidate_2
+Email: candidate_2@gmail.com
+Phone: +1-742-423-3473
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 2 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: sql, machine learning, tensorflow, tableau, communication, excel.","sql, machine learning, tensorflow, tableau, communication, excel",2.0,3
+RES_003,Finance,"Name: Candidate_3
+Email: candidate_3@gmail.com
+Phone: +1-417-572-8404
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 1 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: sap, excel, valuation, communication.","sap, excel, valuation, communication",1.0,1
+RES_004,Data Science,"Name: Candidate_4
+Email: candidate_4@gmail.com
+Phone: +1-573-694-1672
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 0 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: sql, nlp, communication, pandas, excel.","sql, nlp, communication, pandas, excel",0.0,1
+RES_005,Finance,"Name: Candidate_5
+Email: candidate_5@gmail.com
+Phone: +1-205-930-6626
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 9 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: auditing, forecasting, financial analysis, communication, excel.","auditing, forecasting, financial analysis, communication, excel",9.0,2
+RES_006,Data Science,"Name: Candidate_6
+Email: candidate_6@gmail.com
+Phone: +1-636-635-3600
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 8 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: scikit-learn, excel, machine learning.","scikit-learn, excel, machine learning",8.0,2
+RES_007,HR,"Name: Candidate_7
+Email: candidate_7@gmail.com
+Phone: +1-167-437-2548
+Address: 123 Main St, USA
+
+Experienced HR Professional with 5 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: hris, recruiting, talent acquisition, communication, excel.","hris, recruiting, talent acquisition, communication, excel",5.0,3
+RES_008,Marketing,"Name: Candidate_8
+Email: candidate_8@gmail.com
+Phone: +1-779-244-6731
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 10 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: social media, content strategy, communication, seo, google analytics.","social media, content strategy, communication, seo, google analytics",10.0,1
+RES_009,HR,"Name: Candidate_9
+Email: candidate_9@gmail.com
+Phone: +1-932-230-9624
+Address: 123 Main St, USA
+
+Experienced HR Professional with 10 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: payroll, screening, recruiting, communication, sourcing.","payroll, screening, recruiting, communication, sourcing",10.0,2
+RES_010,Data Science,"Name: Candidate_10
+Email: candidate_10@gmail.com
+Phone: +1-449-884-8967
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 10 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: numpy, tensorflow, pytorch, scikit-learn, python.","numpy, tensorflow, pytorch, scikit-learn, python",10.0,2
+RES_011,Software Engineering,"Name: Candidate_11
+Email: candidate_11@gmail.com
+Phone: +1-889-652-9626
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 3 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: c#, kubernetes, typescript, communication.","c#, kubernetes, typescript, communication",3.0,3
+RES_012,Data Science,"Name: Candidate_12
+Email: candidate_12@gmail.com
+Phone: +1-285-951-3712
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 10 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: tableau, sql, numpy, communication.","tableau, sql, numpy, communication",10.0,1
+RES_013,Finance,"Name: Candidate_13
+Email: candidate_13@gmail.com
+Phone: +1-646-344-6070
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 0 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: auditing, accounting, sap, communication.","auditing, accounting, sap, communication",0.0,1
+RES_014,Finance,"Name: Candidate_14
+Email: candidate_14@gmail.com
+Phone: +1-265-936-4271
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 3 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: auditing, forecasting, taxation, sap, communication, excel.","auditing, forecasting, taxation, sap, communication, excel",3.0,1
+RES_015,Marketing,"Name: Candidate_15
+Email: candidate_15@gmail.com
+Phone: +1-828-966-9452
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 2 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: branding, content strategy, sem.","branding, content strategy, sem",2.0,2
+RES_016,Data Science,"Name: Candidate_16
+Email: candidate_16@gmail.com
+Phone: +1-950-547-2502
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 4 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: pytorch, numpy, machine learning, nlp.","pytorch, numpy, machine learning, nlp",4.0,1
+RES_017,Software Engineering,"Name: Candidate_17
+Email: candidate_17@gmail.com
+Phone: +1-614-482-4862
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 7 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: react, java, communication.","react, java, communication",7.0,2
+RES_018,Finance,"Name: Candidate_18
+Email: candidate_18@gmail.com
+Phone: +1-910-249-3254
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 1 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: accounting, valuation, communication.","accounting, valuation, communication",1.0,1
+RES_019,Data Science,"Name: Candidate_19
+Email: candidate_19@gmail.com
+Phone: +1-119-362-4533
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 4 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: numpy, machine learning, nlp, tableau, python, communication.","numpy, machine learning, nlp, tableau, python, communication",4.0,3
+RES_020,Software Engineering,"Name: Candidate_20
+Email: candidate_20@gmail.com
+Phone: +1-344-529-8489
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 8 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: c#, javascript, typescript, java, communication, excel.","c#, javascript, typescript, java, communication, excel",8.0,3
+RES_021,Data Science,"Name: Candidate_21
+Email: candidate_21@gmail.com
+Phone: +1-247-398-8032
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 1 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: nlp, tensorflow, tableau, scikit-learn, python, excel.","nlp, tensorflow, tableau, scikit-learn, python, excel",1.0,2
+RES_022,Data Science,"Name: Candidate_22
+Email: candidate_22@gmail.com
+Phone: +1-638-657-9312
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 9 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: numpy, nlp, tensorflow, python, pandas, excel.","numpy, nlp, tensorflow, python, pandas, excel",9.0,1
+RES_023,Marketing,"Name: Candidate_23
+Email: candidate_23@gmail.com
+Phone: +1-465-907-2106
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 8 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: branding, excel, content strategy, communication, seo, google analytics.","branding, excel, content strategy, communication, seo, google analytics",8.0,1
+RES_024,HR,"Name: Candidate_24
+Email: candidate_24@gmail.com
+Phone: +1-145-460-9945
+Address: 123 Main St, USA
+
+Experienced HR Professional with 3 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: recruiting, talent acquisition, communication.","recruiting, talent acquisition, communication",3.0,2
+RES_025,HR,"Name: Candidate_25
+Email: candidate_25@gmail.com
+Phone: +1-137-400-4302
+Address: 123 Main St, USA
+
+Experienced HR Professional with 10 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: payroll, recruiting, talent acquisition, excel, sourcing.","payroll, recruiting, talent acquisition, excel, sourcing",10.0,1
+RES_026,Data Science,"Name: Candidate_26
+Email: candidate_26@gmail.com
+Phone: +1-359-137-4131
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 3 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: sql, machine learning, nlp, pytorch, excel.","sql, machine learning, nlp, pytorch, excel",3.0,2
+RES_027,HR,"Name: Candidate_27
+Email: candidate_27@gmail.com
+Phone: +1-918-476-8159
+Address: 123 Main St, USA
+
+Experienced HR Professional with 5 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: screening, talent acquisition, communication.","screening, talent acquisition, communication",5.0,2
+RES_028,Finance,"Name: Candidate_28
+Email: candidate_28@gmail.com
+Phone: +1-916-631-5369
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 7 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: auditing, forecasting, valuation, financial analysis, communication, excel.","auditing, forecasting, valuation, financial analysis, communication, excel",7.0,2
+RES_029,Data Science,"Name: Candidate_29
+Email: candidate_29@gmail.com
+Phone: +1-181-435-5843
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 6 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: pytorch, pandas, nlp, tensorflow.","pytorch, pandas, nlp, tensorflow",6.0,1
+RES_030,HR,"Name: Candidate_30
+Email: candidate_30@gmail.com
+Phone: +1-729-545-5498
+Address: 123 Main St, USA
+
+Experienced HR Professional with 7 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: payroll, recruiting, talent acquisition, communication, excel, sourcing.","payroll, recruiting, talent acquisition, communication, excel, sourcing",7.0,2
+RES_031,Data Science,"Name: Candidate_31
+Email: candidate_31@gmail.com
+Phone: +1-722-794-8179
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 1 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: numpy, sql, nlp, tensorflow, tableau, python.","numpy, sql, nlp, tensorflow, tableau, python",1.0,2
+RES_032,Data Science,"Name: Candidate_32
+Email: candidate_32@gmail.com
+Phone: +1-795-560-7077
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 2 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: sql, numpy, tensorflow, tableau, python.","sql, numpy, tensorflow, tableau, python",2.0,1
+RES_033,HR,"Name: Candidate_33
+Email: candidate_33@gmail.com
+Phone: +1-765-385-5089
+Address: 123 Main St, USA
+
+Experienced HR Professional with 7 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: hris, recruiting, excel, talent acquisition.","hris, recruiting, excel, talent acquisition",7.0,2
+RES_034,Data Science,"Name: Candidate_34
+Email: candidate_34@gmail.com
+Phone: +1-366-820-8311
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 0 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: sql, nlp, pytorch, communication, pandas, excel.","sql, nlp, pytorch, communication, pandas, excel",0.0,2
+RES_035,Software Engineering,"Name: Candidate_35
+Email: candidate_35@gmail.com
+Phone: +1-830-555-2438
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 9 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: docker, c++, javascript, c#, aws, excel.","docker, c++, javascript, c#, aws, excel",9.0,1
+RES_036,HR,"Name: Candidate_36
+Email: candidate_36@gmail.com
+Phone: +1-407-971-3580
+Address: 123 Main St, USA
+
+Experienced HR Professional with 10 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: screening, excel, communication.","screening, excel, communication",10.0,1
+RES_037,Software Engineering,"Name: Candidate_37
+Email: candidate_37@gmail.com
+Phone: +1-909-605-1430
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 5 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: javascript, c++, communication.","javascript, c++, communication",5.0,2
+RES_038,HR,"Name: Candidate_38
+Email: candidate_38@gmail.com
+Phone: +1-834-836-8842
+Address: 123 Main St, USA
+
+Experienced HR Professional with 8 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: excel, recruiting, communication, sourcing.","excel, recruiting, communication, sourcing",8.0,2
+RES_039,Marketing,"Name: Candidate_39
+Email: candidate_39@gmail.com
+Phone: +1-560-577-9476
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 6 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: content strategy, sem, google analytics.","content strategy, sem, google analytics",6.0,2
+RES_040,HR,"Name: Candidate_40
+Email: candidate_40@gmail.com
+Phone: +1-227-630-3507
+Address: 123 Main St, USA
+
+Experienced HR Professional with 2 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: hris, excel, recruiting.","hris, excel, recruiting",2.0,2
+RES_041,HR,"Name: Candidate_41
+Email: candidate_41@gmail.com
+Phone: +1-180-356-4216
+Address: 123 Main St, USA
+
+Experienced HR Professional with 2 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: hris, screening, excel, talent acquisition.","hris, screening, excel, talent acquisition",2.0,1
+RES_042,Marketing,"Name: Candidate_42
+Email: candidate_42@gmail.com
+Phone: +1-272-706-3526
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 4 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: excel, social media, content strategy, communication, sem.","excel, social media, content strategy, communication, sem",4.0,1
+RES_043,Software Engineering,"Name: Candidate_43
+Email: candidate_43@gmail.com
+Phone: +1-756-889-5336
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 10 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: c#, java, aws, git, excel.","c#, java, aws, git, excel",10.0,2
+RES_044,Software Engineering,"Name: Candidate_44
+Email: candidate_44@gmail.com
+Phone: +1-396-757-5949
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 9 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: kubernetes, aws, docker.","kubernetes, aws, docker",9.0,1
+RES_045,Finance,"Name: Candidate_45
+Email: candidate_45@gmail.com
+Phone: +1-550-525-8933
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 3 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: auditing, valuation, sap, accounting, excel.","auditing, valuation, sap, accounting, excel",3.0,2
+RES_046,Finance,"Name: Candidate_46
+Email: candidate_46@gmail.com
+Phone: +1-233-878-7070
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 3 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: forecasting, excel, valuation, communication.","forecasting, excel, valuation, communication",3.0,1
+RES_047,Marketing,"Name: Candidate_47
+Email: candidate_47@gmail.com
+Phone: +1-353-244-2586
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 8 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: copywriting, branding, social media, sem.","copywriting, branding, social media, sem",8.0,1
+RES_048,Data Science,"Name: Candidate_48
+Email: candidate_48@gmail.com
+Phone: +1-263-610-9433
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 4 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: numpy, sql, tensorflow, tableau, scikit-learn, communication.","numpy, sql, tensorflow, tableau, scikit-learn, communication",4.0,3
+RES_049,Finance,"Name: Candidate_49
+Email: candidate_49@gmail.com
+Phone: +1-320-697-6781
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 7 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: forecasting, taxation, sap, accounting, excel.","forecasting, taxation, sap, accounting, excel",7.0,2
+RES_050,Data Science,"Name: Candidate_50
+Email: candidate_50@gmail.com
+Phone: +1-370-844-6992
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 0 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: sql, nlp, pytorch, python, pandas, excel.","sql, nlp, pytorch, python, pandas, excel",0.0,1
+RES_051,Finance,"Name: Candidate_51
+Email: candidate_51@gmail.com
+Phone: +1-471-666-5728
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 5 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: forecasting, excel, communication.","forecasting, excel, communication",5.0,1
+RES_052,Data Science,"Name: Candidate_52
+Email: candidate_52@gmail.com
+Phone: +1-199-503-7114
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 6 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: numpy, tableau, communication, pandas, excel.","numpy, tableau, communication, pandas, excel",6.0,2
+RES_053,HR,"Name: Candidate_53
+Email: candidate_53@gmail.com
+Phone: +1-141-146-1637
+Address: 123 Main St, USA
+
+Experienced HR Professional with 8 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: hris, screening, excel, sourcing.","hris, screening, excel, sourcing",8.0,3
+RES_054,Software Engineering,"Name: Candidate_54
+Email: candidate_54@gmail.com
+Phone: +1-266-502-5902
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 5 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: c++, kubernetes, aws, git, communication, node.js.","c++, kubernetes, aws, git, communication, node.js",5.0,2
+RES_055,Marketing,"Name: Candidate_55
+Email: candidate_55@gmail.com
+Phone: +1-439-789-2795
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 5 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: seo, branding, social media, communication, excel, google analytics.","seo, branding, social media, communication, excel, google analytics",5.0,2
+RES_056,Finance,"Name: Candidate_56
+Email: candidate_56@gmail.com
+Phone: +1-771-901-4728
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 9 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: auditing, sap, communication.","auditing, sap, communication",9.0,1
+RES_057,Data Science,"Name: Candidate_57
+Email: candidate_57@gmail.com
+Phone: +1-119-551-6139
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 9 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: numpy, machine learning, scikit-learn, python, pandas, excel.","numpy, machine learning, scikit-learn, python, pandas, excel",9.0,1
+RES_058,Finance,"Name: Candidate_58
+Email: candidate_58@gmail.com
+Phone: +1-968-853-2020
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 2 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: auditing, excel, communication, taxation.","auditing, excel, communication, taxation",2.0,1
+RES_059,Software Engineering,"Name: Candidate_59
+Email: candidate_59@gmail.com
+Phone: +1-277-570-9734
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 8 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: docker, react, kubernetes, aws, node.js.","docker, react, kubernetes, aws, node.js",8.0,1
+RES_060,HR,"Name: Candidate_60
+Email: candidate_60@gmail.com
+Phone: +1-671-405-4684
+Address: 123 Main St, USA
+
+Experienced HR Professional with 8 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: recruiting, payroll, communication, sourcing.","recruiting, payroll, communication, sourcing",8.0,1
+RES_061,HR,"Name: Candidate_61
+Email: candidate_61@gmail.com
+Phone: +1-394-224-9899
+Address: 123 Main St, USA
+
+Experienced HR Professional with 4 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: payroll, screening, talent acquisition, communication, recruiting, excel.","payroll, screening, talent acquisition, communication, recruiting, excel",4.0,2
+RES_062,Finance,"Name: Candidate_62
+Email: candidate_62@gmail.com
+Phone: +1-180-454-8247
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 6 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: sap, excel, valuation, communication.","sap, excel, valuation, communication",6.0,2
+RES_063,HR,"Name: Candidate_63
+Email: candidate_63@gmail.com
+Phone: +1-858-700-4920
+Address: 123 Main St, USA
+
+Experienced HR Professional with 7 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: screening, excel, recruiting, communication.","screening, excel, recruiting, communication",7.0,1
+RES_064,Software Engineering,"Name: Candidate_64
+Email: candidate_64@gmail.com
+Phone: +1-523-438-8739
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 0 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: javascript, aws, java, c#.","javascript, aws, java, c#",0.0,2
+RES_065,Data Science,"Name: Candidate_65
+Email: candidate_65@gmail.com
+Phone: +1-768-999-8793
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 10 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: numpy, nlp, sql.","numpy, nlp, sql",10.0,2
+RES_066,Finance,"Name: Candidate_66
+Email: candidate_66@gmail.com
+Phone: +1-767-687-4804
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 10 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: auditing, valuation, taxation, sap, excel.","auditing, valuation, taxation, sap, excel",10.0,1
+RES_067,Marketing,"Name: Candidate_67
+Email: candidate_67@gmail.com
+Phone: +1-506-906-9116
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 0 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: communication, excel, google analytics, seo.","communication, excel, google analytics, seo",0.0,3
+RES_068,Software Engineering,"Name: Candidate_68
+Email: candidate_68@gmail.com
+Phone: +1-209-443-5662
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 4 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: typescript, excel, git.","typescript, excel, git",4.0,2
+RES_069,Finance,"Name: Candidate_69
+Email: candidate_69@gmail.com
+Phone: +1-438-266-8518
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 10 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: auditing, financial analysis, communication, accounting, excel.","auditing, financial analysis, communication, accounting, excel",10.0,2
+RES_070,HR,"Name: Candidate_70
+Email: candidate_70@gmail.com
+Phone: +1-515-946-8007
+Address: 123 Main St, USA
+
+Experienced HR Professional with 2 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: screening, talent acquisition, recruiting, communication, sourcing.","screening, talent acquisition, recruiting, communication, sourcing",2.0,1
+RES_071,Marketing,"Name: Candidate_71
+Email: candidate_71@gmail.com
+Phone: +1-431-354-1111
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 5 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: communication, branding, google analytics.","communication, branding, google analytics",5.0,1
+RES_072,HR,"Name: Candidate_72
+Email: candidate_72@gmail.com
+Phone: +1-468-809-4871
+Address: 123 Main St, USA
+
+Experienced HR Professional with 6 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: screening, recruiting, talent acquisition, communication, excel.","screening, recruiting, talent acquisition, communication, excel",6.0,1
+RES_073,Data Science,"Name: Candidate_73
+Email: candidate_73@gmail.com
+Phone: +1-754-402-7021
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 10 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: numpy, sql, nlp, pytorch, pandas.","numpy, sql, nlp, pytorch, pandas",10.0,1
+RES_074,Marketing,"Name: Candidate_74
+Email: candidate_74@gmail.com
+Phone: +1-720-482-7813
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 3 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: communication, branding, content strategy, google analytics.","communication, branding, content strategy, google analytics",3.0,1
+RES_075,Marketing,"Name: Candidate_75
+Email: candidate_75@gmail.com
+Phone: +1-820-470-2279
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 7 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: sem, branding, social media, copywriting.","sem, branding, social media, copywriting",7.0,2
+RES_076,Marketing,"Name: Candidate_76
+Email: candidate_76@gmail.com
+Phone: +1-435-974-9525
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 1 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: sem, excel, google analytics, communication.","sem, excel, google analytics, communication",1.0,1
+RES_077,Finance,"Name: Candidate_77
+Email: candidate_77@gmail.com
+Phone: +1-235-625-7806
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 1 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: auditing, forecasting, taxation, accounting, excel.","auditing, forecasting, taxation, accounting, excel",1.0,2
+RES_078,Finance,"Name: Candidate_78
+Email: candidate_78@gmail.com
+Phone: +1-692-174-1742
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 9 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: taxation, financial analysis, sap, accounting, excel.","taxation, financial analysis, sap, accounting, excel",9.0,1
+RES_079,Finance,"Name: Candidate_79
+Email: candidate_79@gmail.com
+Phone: +1-393-518-3948
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 5 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: auditing, accounting, excel.","auditing, accounting, excel",5.0,2
+RES_080,Software Engineering,"Name: Candidate_80
+Email: candidate_80@gmail.com
+Phone: +1-799-777-9835
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 10 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: docker, react, c#, git, node.js, excel.","docker, react, c#, git, node.js, excel",10.0,3
+RES_081,Software Engineering,"Name: Candidate_81
+Email: candidate_81@gmail.com
+Phone: +1-641-230-4648
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 10 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: kubernetes, c++, react.","kubernetes, c++, react",10.0,2
+RES_082,Data Science,"Name: Candidate_82
+Email: candidate_82@gmail.com
+Phone: +1-335-353-8546
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 0 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: sql, machine learning, nlp, tableau, communication, excel.","sql, machine learning, nlp, tableau, communication, excel",0.0,3
+RES_083,HR,"Name: Candidate_83
+Email: candidate_83@gmail.com
+Phone: +1-346-311-2102
+Address: 123 Main St, USA
+
+Experienced HR Professional with 2 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: hris, excel, communication.","hris, excel, communication",2.0,1
+RES_084,Data Science,"Name: Candidate_84
+Email: candidate_84@gmail.com
+Phone: +1-549-339-9843
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 9 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: scikit-learn, sql, python.","scikit-learn, sql, python",9.0,1
+RES_085,Software Engineering,"Name: Candidate_85
+Email: candidate_85@gmail.com
+Phone: +1-342-409-3347
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 0 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: javascript, aws, git, node.js, excel.","javascript, aws, git, node.js, excel",0.0,1
+RES_086,Marketing,"Name: Candidate_86
+Email: candidate_86@gmail.com
+Phone: +1-537-669-9120
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 3 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: content strategy, seo, excel, google analytics.","content strategy, seo, excel, google analytics",3.0,1
+RES_087,Data Science,"Name: Candidate_87
+Email: candidate_87@gmail.com
+Phone: +1-485-288-9813
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 5 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: sql, numpy, machine learning, nlp, tensorflow, tableau.","sql, numpy, machine learning, nlp, tensorflow, tableau",5.0,3
+RES_088,Finance,"Name: Candidate_88
+Email: candidate_88@gmail.com
+Phone: +1-526-670-9683
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 3 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: auditing, forecasting, financial analysis, sap, excel.","auditing, forecasting, financial analysis, sap, excel",3.0,2
+RES_089,Software Engineering,"Name: Candidate_89
+Email: candidate_89@gmail.com
+Phone: +1-967-479-2514
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 6 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: docker, c#, node.js, aws.","docker, c#, node.js, aws",6.0,1
+RES_090,Marketing,"Name: Candidate_90
+Email: candidate_90@gmail.com
+Phone: +1-322-590-4422
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 3 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: seo, branding, social media, content strategy, communication, sem.","seo, branding, social media, content strategy, communication, sem",3.0,1
+RES_091,HR,"Name: Candidate_91
+Email: candidate_91@gmail.com
+Phone: +1-864-872-8846
+Address: 123 Main St, USA
+
+Experienced HR Professional with 4 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: communication, sourcing.","communication, sourcing",4.0,3
+RES_092,Software Engineering,"Name: Candidate_92
+Email: candidate_92@gmail.com
+Phone: +1-646-764-6886
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 9 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: docker, react, javascript, kubernetes, typescript, node.js.","docker, react, javascript, kubernetes, typescript, node.js",9.0,2
+RES_093,HR,"Name: Candidate_93
+Email: candidate_93@gmail.com
+Phone: +1-479-420-7781
+Address: 123 Main St, USA
+
+Experienced HR Professional with 4 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: hris, payroll, recruiting, communication, excel.","hris, payroll, recruiting, communication, excel",4.0,1
+RES_094,Data Science,"Name: Candidate_94
+Email: candidate_94@gmail.com
+Phone: +1-402-256-4214
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 9 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: pytorch, sql, python, nlp.","pytorch, sql, python, nlp",9.0,2
+RES_095,HR,"Name: Candidate_95
+Email: candidate_95@gmail.com
+Phone: +1-881-941-9005
+Address: 123 Main St, USA
+
+Experienced HR Professional with 3 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: recruiting, excel, payroll, talent acquisition.","recruiting, excel, payroll, talent acquisition",3.0,1
+RES_096,Finance,"Name: Candidate_96
+Email: candidate_96@gmail.com
+Phone: +1-757-160-9584
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 7 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: auditing, financial analysis, sap, communication, accounting.","auditing, financial analysis, sap, communication, accounting",7.0,1
+RES_097,Data Science,"Name: Candidate_97
+Email: candidate_97@gmail.com
+Phone: +1-962-745-4791
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 1 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: sql, python, numpy.","sql, python, numpy",1.0,3
+RES_098,Data Science,"Name: Candidate_98
+Email: candidate_98@gmail.com
+Phone: +1-106-644-7739
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 2 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: machine learning, nlp, tensorflow, tableau, python, excel.","machine learning, nlp, tensorflow, tableau, python, excel",2.0,1
+RES_099,Data Science,"Name: Candidate_99
+Email: candidate_99@gmail.com
+Phone: +1-925-283-2753
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 0 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: sql, nlp, pytorch, python, communication.","sql, nlp, pytorch, python, communication",0.0,2
+RES_100,Data Science,"Name: Candidate_100
+Email: candidate_100@gmail.com
+Phone: +1-373-914-7502
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 8 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: tableau, pytorch, nlp, tensorflow.","tableau, pytorch, nlp, tensorflow",8.0,1
+RES_101,Data Science,"Name: Candidate_101
+Email: candidate_101@gmail.com
+Phone: +1-978-765-1519
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 5 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: tensorflow, tableau, scikit-learn, pytorch, pandas, excel.","tensorflow, tableau, scikit-learn, pytorch, pandas, excel",5.0,3
+RES_102,Data Science,"Name: Candidate_102
+Email: candidate_102@gmail.com
+Phone: +1-965-544-6427
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 6 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: numpy, scikit-learn, python, communication, pandas, excel.","numpy, scikit-learn, python, communication, pandas, excel",6.0,1
+RES_103,Marketing,"Name: Candidate_103
+Email: candidate_103@gmail.com
+Phone: +1-377-147-2218
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 1 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: branding, copywriting, communication.","branding, copywriting, communication",1.0,2
+RES_104,HR,"Name: Candidate_104
+Email: candidate_104@gmail.com
+Phone: +1-312-701-3362
+Address: 123 Main St, USA
+
+Experienced HR Professional with 8 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: excel, recruiting, talent acquisition.","excel, recruiting, talent acquisition",8.0,2
+RES_105,Finance,"Name: Candidate_105
+Email: candidate_105@gmail.com
+Phone: +1-873-857-3292
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 1 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: forecasting, valuation, communication, taxation.","forecasting, valuation, communication, taxation",1.0,1
+RES_106,Data Science,"Name: Candidate_106
+Email: candidate_106@gmail.com
+Phone: +1-448-719-7499
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 8 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: sql, scikit-learn, python, pandas, excel.","sql, scikit-learn, python, pandas, excel",8.0,2
+RES_107,HR,"Name: Candidate_107
+Email: candidate_107@gmail.com
+Phone: +1-290-796-7227
+Address: 123 Main St, USA
+
+Experienced HR Professional with 0 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: payroll, screening, talent acquisition, communication, excel, sourcing.","payroll, screening, talent acquisition, communication, excel, sourcing",0.0,2
+RES_108,Data Science,"Name: Candidate_108
+Email: candidate_108@gmail.com
+Phone: +1-257-489-3527
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 9 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: pandas, pytorch, excel, communication.","pandas, pytorch, excel, communication",9.0,1
+RES_109,Finance,"Name: Candidate_109
+Email: candidate_109@gmail.com
+Phone: +1-468-879-5419
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 5 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: auditing, sap, excel.","auditing, sap, excel",5.0,1
+RES_110,Data Science,"Name: Candidate_110
+Email: candidate_110@gmail.com
+Phone: +1-126-191-6798
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 2 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: sql, machine learning, nlp, tableau, python, excel.","sql, machine learning, nlp, tableau, python, excel",2.0,1
+RES_111,Marketing,"Name: Candidate_111
+Email: candidate_111@gmail.com
+Phone: +1-897-186-4977
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 1 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: seo, excel, social media, communication, copywriting.","seo, excel, social media, communication, copywriting",1.0,2
+RES_112,Marketing,"Name: Candidate_112
+Email: candidate_112@gmail.com
+Phone: +1-249-164-3739
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 8 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: excel, social media, communication, copywriting, google analytics.","excel, social media, communication, copywriting, google analytics",8.0,1
+RES_113,Finance,"Name: Candidate_113
+Email: candidate_113@gmail.com
+Phone: +1-708-731-4203
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 4 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: forecasting, valuation, sap, communication, accounting, excel.","forecasting, valuation, sap, communication, accounting, excel",4.0,1
+RES_114,Finance,"Name: Candidate_114
+Email: candidate_114@gmail.com
+Phone: +1-923-982-6399
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 1 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: valuation, communication, taxation.","valuation, communication, taxation",1.0,1
+RES_115,Finance,"Name: Candidate_115
+Email: candidate_115@gmail.com
+Phone: +1-421-281-7524
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 5 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: forecasting, sap, auditing, valuation.","forecasting, sap, auditing, valuation",5.0,1
+RES_116,HR,"Name: Candidate_116
+Email: candidate_116@gmail.com
+Phone: +1-473-216-4273
+Address: 123 Main St, USA
+
+Experienced HR Professional with 4 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: hris, recruiting, talent acquisition, communication, excel, sourcing.","hris, recruiting, talent acquisition, communication, excel, sourcing",4.0,2
+RES_117,Marketing,"Name: Candidate_117
+Email: candidate_117@gmail.com
+Phone: +1-916-398-2133
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 8 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: branding, copywriting, communication.","branding, copywriting, communication",8.0,1
+RES_118,Finance,"Name: Candidate_118
+Email: candidate_118@gmail.com
+Phone: +1-908-486-2211
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 10 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: forecasting, valuation, financial analysis, sap, communication.","forecasting, valuation, financial analysis, sap, communication",10.0,1
+RES_119,Finance,"Name: Candidate_119
+Email: candidate_119@gmail.com
+Phone: +1-818-931-9796
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 9 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: taxation, financial analysis, sap, communication, excel.","taxation, financial analysis, sap, communication, excel",9.0,1
+RES_120,Marketing,"Name: Candidate_120
+Email: candidate_120@gmail.com
+Phone: +1-762-727-1725
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 10 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: content strategy, copywriting, google analytics.","content strategy, copywriting, google analytics",10.0,3
+RES_121,Marketing,"Name: Candidate_121
+Email: candidate_121@gmail.com
+Phone: +1-327-622-9499
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 10 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: seo, excel, content strategy, sem, google analytics.","seo, excel, content strategy, sem, google analytics",10.0,2
+RES_122,Marketing,"Name: Candidate_122
+Email: candidate_122@gmail.com
+Phone: +1-890-795-9199
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 9 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: copywriting, branding, content strategy, excel.","copywriting, branding, content strategy, excel",9.0,2
+RES_123,Software Engineering,"Name: Candidate_123
+Email: candidate_123@gmail.com
+Phone: +1-456-419-6620
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 5 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: react, c++, c#, typescript, git, communication.","react, c++, c#, typescript, git, communication",5.0,3
+RES_124,Finance,"Name: Candidate_124
+Email: candidate_124@gmail.com
+Phone: +1-563-426-2100
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 3 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: auditing, valuation, taxation, communication, accounting.","auditing, valuation, taxation, communication, accounting",3.0,2
+RES_125,HR,"Name: Candidate_125
+Email: candidate_125@gmail.com
+Phone: +1-793-919-3692
+Address: 123 Main St, USA
+
+Experienced HR Professional with 0 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: excel, talent acquisition, communication.","excel, talent acquisition, communication",0.0,2
+RES_126,Software Engineering,"Name: Candidate_126
+Email: candidate_126@gmail.com
+Phone: +1-337-916-7636
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 8 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: kubernetes, node.js, react, docker.","kubernetes, node.js, react, docker",8.0,1
+RES_127,Software Engineering,"Name: Candidate_127
+Email: candidate_127@gmail.com
+Phone: +1-498-104-4519
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 2 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: docker, react, javascript, java, git, communication.","docker, react, javascript, java, git, communication",2.0,2
+RES_128,Software Engineering,"Name: Candidate_128
+Email: candidate_128@gmail.com
+Phone: +1-291-474-6340
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 4 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: c#, kubernetes, git.","c#, kubernetes, git",4.0,2
+RES_129,Software Engineering,"Name: Candidate_129
+Email: candidate_129@gmail.com
+Phone: +1-701-216-6700
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 7 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: react, kubernetes, aws, git, communication, node.js.","react, kubernetes, aws, git, communication, node.js",7.0,1
+RES_130,HR,"Name: Candidate_130
+Email: candidate_130@gmail.com
+Phone: +1-344-412-2916
+Address: 123 Main St, USA
+
+Experienced HR Professional with 7 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: payroll, excel, recruiting, communication.","payroll, excel, recruiting, communication",7.0,2
+RES_131,Software Engineering,"Name: Candidate_131
+Email: candidate_131@gmail.com
+Phone: +1-290-598-9804
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 5 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: react, c++, kubernetes, git, communication, excel.","react, c++, kubernetes, git, communication, excel",5.0,2
+RES_132,Software Engineering,"Name: Candidate_132
+Email: candidate_132@gmail.com
+Phone: +1-986-467-1157
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 8 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: docker, c++, java, communication, node.js.","docker, c++, java, communication, node.js",8.0,1
+RES_133,Finance,"Name: Candidate_133
+Email: candidate_133@gmail.com
+Phone: +1-525-827-8272
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 2 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: auditing, forecasting, valuation, taxation, communication, excel.","auditing, forecasting, valuation, taxation, communication, excel",2.0,1
+RES_134,Finance,"Name: Candidate_134
+Email: candidate_134@gmail.com
+Phone: +1-381-330-9808
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 2 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: forecasting, sap, excel.","forecasting, sap, excel",2.0,1
+RES_135,HR,"Name: Candidate_135
+Email: candidate_135@gmail.com
+Phone: +1-893-656-7010
+Address: 123 Main St, USA
+
+Experienced HR Professional with 2 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: screening, excel, recruiting, communication.","screening, excel, recruiting, communication",2.0,2
+RES_136,Marketing,"Name: Candidate_136
+Email: candidate_136@gmail.com
+Phone: +1-404-995-1528
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 0 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: sem, seo, excel, content strategy, copywriting.","sem, seo, excel, content strategy, copywriting",0.0,2
+RES_137,Finance,"Name: Candidate_137
+Email: candidate_137@gmail.com
+Phone: +1-314-930-6744
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 4 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: auditing, accounting, forecasting.","auditing, accounting, forecasting",4.0,1
+RES_138,Marketing,"Name: Candidate_138
+Email: candidate_138@gmail.com
+Phone: +1-459-645-5605
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 10 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: social media, copywriting, communication, seo.","social media, copywriting, communication, seo",10.0,1
+RES_139,Marketing,"Name: Candidate_139
+Email: candidate_139@gmail.com
+Phone: +1-160-383-3078
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 8 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: sem, branding, social media, communication, copywriting.","sem, branding, social media, communication, copywriting",8.0,1
+RES_140,Software Engineering,"Name: Candidate_140
+Email: candidate_140@gmail.com
+Phone: +1-691-747-5402
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 3 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: docker, react, c++, javascript, aws.","docker, react, c++, javascript, aws",3.0,1
+RES_141,Finance,"Name: Candidate_141
+Email: candidate_141@gmail.com
+Phone: +1-811-998-7046
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 6 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: sap, excel, taxation.","sap, excel, taxation",6.0,1
+RES_142,Finance,"Name: Candidate_142
+Email: candidate_142@gmail.com
+Phone: +1-970-164-9756
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 7 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: auditing, accounting, valuation.","auditing, accounting, valuation",7.0,1
+RES_143,Finance,"Name: Candidate_143
+Email: candidate_143@gmail.com
+Phone: +1-390-445-9967
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 3 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: auditing, sap, valuation, taxation.","auditing, sap, valuation, taxation",3.0,3
+RES_144,Marketing,"Name: Candidate_144
+Email: candidate_144@gmail.com
+Phone: +1-116-227-3588
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 2 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: copywriting, branding, excel, content strategy, communication, seo.","copywriting, branding, excel, content strategy, communication, seo",2.0,2
+RES_145,Finance,"Name: Candidate_145
+Email: candidate_145@gmail.com
+Phone: +1-770-469-5102
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 7 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: forecasting, financial analysis, sap, accounting, excel.","forecasting, financial analysis, sap, accounting, excel",7.0,1
+RES_146,Data Science,"Name: Candidate_146
+Email: candidate_146@gmail.com
+Phone: +1-539-771-2494
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 5 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: pytorch, sql, python, scikit-learn.","pytorch, sql, python, scikit-learn",5.0,2
+RES_147,Data Science,"Name: Candidate_147
+Email: candidate_147@gmail.com
+Phone: +1-631-796-8291
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 0 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: tableau, scikit-learn, numpy.","tableau, scikit-learn, numpy",0.0,1
+RES_148,Data Science,"Name: Candidate_148
+Email: candidate_148@gmail.com
+Phone: +1-172-334-7276
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 0 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: sql, numpy, machine learning.","sql, numpy, machine learning",0.0,2
+RES_149,Data Science,"Name: Candidate_149
+Email: candidate_149@gmail.com
+Phone: +1-170-643-1138
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 1 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: numpy, sql, nlp, pytorch, excel.","numpy, sql, nlp, pytorch, excel",1.0,1
+RES_150,Marketing,"Name: Candidate_150
+Email: candidate_150@gmail.com
+Phone: +1-553-980-4559
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 10 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: excel, social media, content strategy, copywriting, google analytics.","excel, social media, content strategy, copywriting, google analytics",10.0,1
+RES_151,Data Science,"Name: Candidate_151
+Email: candidate_151@gmail.com
+Phone: +1-539-422-3290
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 1 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: tableau, sql, tensorflow.","tableau, sql, tensorflow",1.0,1
+RES_152,Software Engineering,"Name: Candidate_152
+Email: candidate_152@gmail.com
+Phone: +1-391-897-1439
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 4 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: kubernetes, aws, excel, git.","kubernetes, aws, excel, git",4.0,2
+RES_153,HR,"Name: Candidate_153
+Email: candidate_153@gmail.com
+Phone: +1-912-345-9108
+Address: 123 Main St, USA
+
+Experienced HR Professional with 3 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: hris, screening, excel, communication.","hris, screening, excel, communication",3.0,2
+RES_154,Finance,"Name: Candidate_154
+Email: candidate_154@gmail.com
+Phone: +1-424-235-7337
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 1 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: excel, valuation.","excel, valuation",1.0,1
+RES_155,Marketing,"Name: Candidate_155
+Email: candidate_155@gmail.com
+Phone: +1-169-114-5295
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 6 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: branding, social media, sem, seo.","branding, social media, sem, seo",6.0,1
+RES_156,Software Engineering,"Name: Candidate_156
+Email: candidate_156@gmail.com
+Phone: +1-818-511-2350
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 0 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: react, kubernetes, typescript, aws, git, communication.","react, kubernetes, typescript, aws, git, communication",0.0,3
+RES_157,Marketing,"Name: Candidate_157
+Email: candidate_157@gmail.com
+Phone: +1-927-259-9788
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 8 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: branding, excel, social media, communication, sem.","branding, excel, social media, communication, sem",8.0,2
+RES_158,HR,"Name: Candidate_158
+Email: candidate_158@gmail.com
+Phone: +1-159-350-2412
+Address: 123 Main St, USA
+
+Experienced HR Professional with 6 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: hris, screening, sourcing.","hris, screening, sourcing",6.0,2
+RES_159,Finance,"Name: Candidate_159
+Email: candidate_159@gmail.com
+Phone: +1-112-824-3248
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 1 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: accounting, sap, financial analysis.","accounting, sap, financial analysis",1.0,1
+RES_160,Data Science,"Name: Candidate_160
+Email: candidate_160@gmail.com
+Phone: +1-229-867-5403
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 2 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: numpy, nlp, tensorflow, pytorch, communication.","numpy, nlp, tensorflow, pytorch, communication",2.0,1
+RES_161,Data Science,"Name: Candidate_161
+Email: candidate_161@gmail.com
+Phone: +1-566-623-6900
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 0 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: nlp, tableau, pytorch, scikit-learn, communication, pandas.","nlp, tableau, pytorch, scikit-learn, communication, pandas",0.0,1
+RES_162,Data Science,"Name: Candidate_162
+Email: candidate_162@gmail.com
+Phone: +1-687-790-2889
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 7 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: pytorch, numpy, pandas, tensorflow.","pytorch, numpy, pandas, tensorflow",7.0,2
+RES_163,Software Engineering,"Name: Candidate_163
+Email: candidate_163@gmail.com
+Phone: +1-472-492-3458
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 8 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: javascript, java, docker.","javascript, java, docker",8.0,1
+RES_164,Software Engineering,"Name: Candidate_164
+Email: candidate_164@gmail.com
+Phone: +1-945-179-7108
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 0 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: react, javascript, typescript, communication, node.js, excel.","react, javascript, typescript, communication, node.js, excel",0.0,2
+RES_165,Data Science,"Name: Candidate_165
+Email: candidate_165@gmail.com
+Phone: +1-147-510-2129
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 8 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: scikit-learn, numpy, nlp.","scikit-learn, numpy, nlp",8.0,2
+RES_166,Finance,"Name: Candidate_166
+Email: candidate_166@gmail.com
+Phone: +1-305-398-5979
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 4 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: auditing, valuation, financial analysis, accounting, excel.","auditing, valuation, financial analysis, accounting, excel",4.0,2
+RES_167,Marketing,"Name: Candidate_167
+Email: candidate_167@gmail.com
+Phone: +1-124-338-9872
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 3 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: seo, copywriting, branding, excel, communication, sem.","seo, copywriting, branding, excel, communication, sem",3.0,1
+RES_168,HR,"Name: Candidate_168
+Email: candidate_168@gmail.com
+Phone: +1-969-855-6038
+Address: 123 Main St, USA
+
+Experienced HR Professional with 10 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: hris, excel, talent acquisition.","hris, excel, talent acquisition",10.0,2
+RES_169,Data Science,"Name: Candidate_169
+Email: candidate_169@gmail.com
+Phone: +1-828-386-2524
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 3 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: sql, python, numpy, machine learning.","sql, python, numpy, machine learning",3.0,2
+RES_170,Data Science,"Name: Candidate_170
+Email: candidate_170@gmail.com
+Phone: +1-236-752-7461
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 3 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: machine learning, nlp, tensorflow, pytorch, communication, pandas.","machine learning, nlp, tensorflow, pytorch, communication, pandas",3.0,2
+RES_171,Data Science,"Name: Candidate_171
+Email: candidate_171@gmail.com
+Phone: +1-422-920-7438
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 9 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: numpy, sql, nlp, scikit-learn, pytorch, excel.","numpy, sql, nlp, scikit-learn, pytorch, excel",9.0,2
+RES_172,HR,"Name: Candidate_172
+Email: candidate_172@gmail.com
+Phone: +1-888-698-2785
+Address: 123 Main St, USA
+
+Experienced HR Professional with 5 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: hris, recruiting, communication, sourcing.","hris, recruiting, communication, sourcing",5.0,1
+RES_173,Software Engineering,"Name: Candidate_173
+Email: candidate_173@gmail.com
+Phone: +1-562-415-8591
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 1 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: react, c#, kubernetes, javascript, communication, node.js.","react, c#, kubernetes, javascript, communication, node.js",1.0,1
+RES_174,HR,"Name: Candidate_174
+Email: candidate_174@gmail.com
+Phone: +1-251-193-5066
+Address: 123 Main St, USA
+
+Experienced HR Professional with 1 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: hris, recruiting, communication, excel, sourcing.","hris, recruiting, communication, excel, sourcing",1.0,1
+RES_175,HR,"Name: Candidate_175
+Email: candidate_175@gmail.com
+Phone: +1-669-866-5093
+Address: 123 Main St, USA
+
+Experienced HR Professional with 6 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: hris, screening, recruiting, excel, sourcing.","hris, screening, recruiting, excel, sourcing",6.0,2
+RES_176,Data Science,"Name: Candidate_176
+Email: candidate_176@gmail.com
+Phone: +1-233-302-7563
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 7 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: pandas, python, excel, scikit-learn.","pandas, python, excel, scikit-learn",7.0,1
+RES_177,HR,"Name: Candidate_177
+Email: candidate_177@gmail.com
+Phone: +1-122-166-4239
+Address: 123 Main St, USA
+
+Experienced HR Professional with 10 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: screening, communication.","screening, communication",10.0,2
+RES_178,Finance,"Name: Candidate_178
+Email: candidate_178@gmail.com
+Phone: +1-687-543-7471
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 2 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: auditing, accounting, excel, communication.","auditing, accounting, excel, communication",2.0,1
+RES_179,Finance,"Name: Candidate_179
+Email: candidate_179@gmail.com
+Phone: +1-556-252-1567
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 0 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: forecasting, valuation, financial analysis, communication, accounting, excel.","forecasting, valuation, financial analysis, communication, accounting, excel",0.0,1
+RES_180,Marketing,"Name: Candidate_180
+Email: candidate_180@gmail.com
+Phone: +1-386-492-3248
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 9 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: branding, excel, communication, seo.","branding, excel, communication, seo",9.0,2
+RES_181,Finance,"Name: Candidate_181
+Email: candidate_181@gmail.com
+Phone: +1-830-467-8859
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 3 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: auditing, excel, taxation.","auditing, excel, taxation",3.0,2
+RES_182,Marketing,"Name: Candidate_182
+Email: candidate_182@gmail.com
+Phone: +1-711-324-1480
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 7 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: seo, branding, social media, excel, google analytics.","seo, branding, social media, excel, google analytics",7.0,1
+RES_183,HR,"Name: Candidate_183
+Email: candidate_183@gmail.com
+Phone: +1-772-346-5366
+Address: 123 Main St, USA
+
+Experienced HR Professional with 0 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: hris, talent acquisition, communication, excel, sourcing.","hris, talent acquisition, communication, excel, sourcing",0.0,2
+RES_184,Marketing,"Name: Candidate_184
+Email: candidate_184@gmail.com
+Phone: +1-965-277-3885
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 0 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: content strategy, excel, communication.","content strategy, excel, communication",0.0,2
+RES_185,Software Engineering,"Name: Candidate_185
+Email: candidate_185@gmail.com
+Phone: +1-676-292-9064
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 9 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: c++, java, git, communication, node.js.","c++, java, git, communication, node.js",9.0,1
+RES_186,Marketing,"Name: Candidate_186
+Email: candidate_186@gmail.com
+Phone: +1-716-324-1326
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 4 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: copywriting, sem, seo.","copywriting, sem, seo",4.0,1
+RES_187,Marketing,"Name: Candidate_187
+Email: candidate_187@gmail.com
+Phone: +1-964-989-6301
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 7 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: communication, content strategy, excel, google analytics.","communication, content strategy, excel, google analytics",7.0,1
+RES_188,Data Science,"Name: Candidate_188
+Email: candidate_188@gmail.com
+Phone: +1-482-821-7481
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 0 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: communication, pandas, nlp, tensorflow.","communication, pandas, nlp, tensorflow",0.0,1
+RES_189,Marketing,"Name: Candidate_189
+Email: candidate_189@gmail.com
+Phone: +1-598-764-6198
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 1 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: branding, content strategy, communication, excel, google analytics.","branding, content strategy, communication, excel, google analytics",1.0,1
+RES_190,Software Engineering,"Name: Candidate_190
+Email: candidate_190@gmail.com
+Phone: +1-414-851-5825
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 8 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: react, c++, javascript, aws, git.","react, c++, javascript, aws, git",8.0,2
+RES_191,Software Engineering,"Name: Candidate_191
+Email: candidate_191@gmail.com
+Phone: +1-754-679-2705
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 2 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: c++, javascript, java, git, communication, node.js.","c++, javascript, java, git, communication, node.js",2.0,2
+RES_192,Finance,"Name: Candidate_192
+Email: candidate_192@gmail.com
+Phone: +1-271-751-2453
+Address: 123 Main St, USA
+
+Corporate Finance Professional with 2 years of experience in budgeting, forecasting, and financial statement analysis. Strong understanding of GAAP auditing, tax regulations, and investment modeling using advanced Excel. Technical Skills: forecasting, excel, valuation.","forecasting, excel, valuation",2.0,1
+RES_193,HR,"Name: Candidate_193
+Email: candidate_193@gmail.com
+Phone: +1-905-210-1020
+Address: 123 Main St, USA
+
+Experienced HR Professional with 7 years in recruiting and talent management. Skilled in screening resumes, employee onboarding, sourcing candidates, and handling employee relations. Proficient in MS Excel and HRIS tools. Technical Skills: recruiting, talent acquisition, communication, sourcing.","recruiting, talent acquisition, communication, sourcing",7.0,1
+RES_194,Data Science,"Name: Candidate_194
+Email: candidate_194@gmail.com
+Phone: +1-484-203-8855
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 6 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: numpy, sql, machine learning, tensorflow, pytorch, excel.","numpy, sql, machine learning, tensorflow, pytorch, excel",6.0,1
+RES_195,Marketing,"Name: Candidate_195
+Email: candidate_195@gmail.com
+Phone: +1-966-134-5831
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 10 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: branding, sem, excel, google analytics.","branding, sem, excel, google analytics",10.0,2
+RES_196,Data Science,"Name: Candidate_196
+Email: candidate_196@gmail.com
+Phone: +1-484-264-2228
+Address: 123 Main St, USA
+
+Dedicated Data Scientist with 5 years of experience. Expert in Python coding, data analysis with Pandas, and training Machine Learning algorithms in Scikit-Learn. Passionate about natural language processing and computer vision. Strong background in SQL databases. Technical Skills: pandas, numpy, tensorflow.","pandas, numpy, tensorflow",5.0,1
+RES_197,Marketing,"Name: Candidate_197
+Email: candidate_197@gmail.com
+Phone: +1-154-203-6424
+Address: 123 Main St, USA
+
+Digital Marketing Manager with 1 years of experience leading marketing campaigns. Proficient in SEO, SEM, Google Analytics, and content optimization. Strong copywriter and brand strategist. Technical Skills: sem, seo, excel, social media, copywriting, google analytics.","sem, seo, excel, social media, copywriting, google analytics",1.0,1
+RES_198,Software Engineering,"Name: Candidate_198
+Email: candidate_198@gmail.com
+Phone: +1-150-502-9043
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 3 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: javascript, c#, typescript, aws, excel.","javascript, c#, typescript, aws, excel",3.0,1
+RES_199,Software Engineering,"Name: Candidate_199
+Email: candidate_199@gmail.com
+Phone: +1-199-126-4390
+Address: 123 Main St, USA
+
+Full Stack Software Developer with 0 years of hands-on experience building web applications. Highly proficient in Java, Javascript, React, and Node.js. Experienced with Docker containers and Git version control on AWS cloud environments. Technical Skills: docker, c#, javascript, typescript, aws, git.","docker, c#, javascript, typescript, aws, git",0.0,1
